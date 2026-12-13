@@ -9,6 +9,8 @@ from pathlib import Path
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 
+from us_calendar import load_calendar
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -30,7 +32,8 @@ def load(root=ROOT):
     if not objects:
         raise ValueError("No knowledge objects")
     validate_days(objects)
-    return {"format": "catholic-context/v1", "records": list(objects.values())}
+    return {"format": "catholic-context/v1", "records": list(objects.values()),
+            "calendar": load_calendar(root, objects)}
 
 
 def validate_days(objects):
@@ -82,11 +85,21 @@ def database(db, bundle, digest):
         CREATE INDEX incoming ON relationships(target_id);
         CREATE VIEW unresolved AS SELECT * FROM relationships
             WHERE target_id NOT IN (SELECT id FROM entries);
+        CREATE TABLE calendar_index(calendar TEXT, local_date TEXT, lectionary TEXT, gospel TEXT,
+            source TEXT, selection TEXT, selection_source TEXT, thursday_lectionary TEXT,
+            thursday_gospel TEXT, PRIMARY KEY(calendar,local_date));
+        CREATE TABLE calendar_people(calendar TEXT, local_date TEXT, person_id TEXT REFERENCES entries,
+            PRIMARY KEY(calendar,local_date,person_id),
+            FOREIGN KEY(calendar,local_date) REFERENCES calendar_index);
         CREATE TABLE days(calendar TEXT, local_date TEXT, entry_id TEXT UNIQUE REFERENCES entries,
             lectionary INTEGER, gospel TEXT, memorial_id TEXT REFERENCES entries,
             reflection_id TEXT REFERENCES entries, PRIMARY KEY(calendar,local_date));
         CREATE TABLE gospel_people(day_id TEXT REFERENCES days(entry_id),
             person_id TEXT REFERENCES entries, PRIMARY KEY(day_id,person_id));
+        CREATE VIEW calendar_coverage AS
+            SELECT c.*, d.entry_id, d.day_status, d.reflection_id, d.reflection_status,
+                d.memorial_id, d.memorial_status
+            FROM calendar_index c LEFT JOIN daily_guide d USING(calendar,local_date);
         CREATE VIEW daily_guide AS
             SELECT d.*, e.title, e.review_status AS day_status,
                 m.title AS memorial, m.review_status AS memorial_status,
@@ -117,6 +130,14 @@ def database(db, bundle, digest):
             for person in day["gospel_person_ids"]:
                 db.execute("INSERT INTO gospel_people VALUES (?,?)", (o["id"], person))
 
+    for day in bundle["calendar"]:
+        alt = day.get("ascension_thursday", {})
+        db.execute("INSERT INTO calendar_index VALUES (?,?,?,?,?,?,?,?,?)", (
+            day["calendar"], day["date"], day["lectionary"], day["gospel"], day["source"],
+            day["selection"], day.get("selection_source"), alt.get("lectionary"), alt.get("gospel")))
+        for pid in day["people"]:
+            db.execute("INSERT INTO calendar_people VALUES (?,?,?)", (day["calendar"], day["date"], pid))
+
 
 def export(output):
     bundle = load()
@@ -136,7 +157,7 @@ def export(output):
         feed.write_bytes(raw)
         sql.replace(output / sql.name)
         feed.replace(output / feed.name)
-    print(f"{len(bundle['records'])} objects, {gaps} unresolved general links. JSON SHA-256 {digest}")
+    print(f"{len(bundle['records'])} objects, {len(bundle['calendar'])} calendar dates, {gaps} unresolved general links. JSON SHA-256 {digest}")
 
 
 if __name__ == "__main__":

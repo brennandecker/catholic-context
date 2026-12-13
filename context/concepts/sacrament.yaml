@@ -1,0 +1,27 @@
+# DRAFT — theological review pending
+id: concept.sacrament
+entity_type: concept
+title: What is a sacrament?
+summary: Christ gave the Church visible signs through which he gives grace. Entering the
+  water in Baptism is one example of how a sacrament engages our senses.
+classification:
+  claim_type: doctrine
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 1131
+  url: https://www.vatican.va/archive/ENG0015/__P35.HTM
+  note: External reference only.
+- source_type: scripture
+  reference: Acts 8:36–39
+  url: https://bible.usccb.org/bible/acts/8
+  note: External reference only.
+relationships:
+  related:
+  - doctrine.grace
+  - sacrament.baptism
+  - sacrament.confirmation
+  - sacrament.eucharist
+notes: Original AI-assisted draft. Classification and source fit await human review.

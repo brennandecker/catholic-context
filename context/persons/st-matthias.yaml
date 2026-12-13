@@ -1,0 +1,25 @@
+# DRAFT — theological review pending
+id: person.st-matthias
+entity_type: person
+title: St. Matthias
+summary: After the Ascension, the disciples sought a witness to the Resurrection who had
+  accompanied Jesus throughout his ministry. They prayed and drew lots, and Matthias joined
+  the eleven apostles.
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: scripture
+  reference: Acts 1:15–26
+  url: https://bible.usccb.org/bible/acts/1
+  note: External reference only.
+- source_type: liturgy
+  reference: U.S. liturgical calendar for 2027, 2027-05-14
+  url: https://www.usccb.org/resources/2027cal.pdf#page=29
+  note: External reference only.
+relationships:
+  related:
+  - person.st-peter-the-apostle
+notes: Original AI-assisted draft. Classification and source fit await human review.

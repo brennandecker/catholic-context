@@ -1,0 +1,203 @@
+---
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { parse } from 'yaml';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ReviewBadge from '../../components/ReviewBadge.astro';
+import { loadKnowledgeEntries, REPO_ROOT } from '../../lib/content';
+import { githubFileUrl } from '../../lib/site';
+
+const entries = loadKnowledgeEntries();
+const ids = new Set(entries.map(({ object }) => object.id));
+const types = [...new Set(entries.map(e => e.object.entity_type))].sort();
+const byDate = new Map(entries.filter(e => e.object.observance).map(e => [e.object.observance!.date, e.object]));
+const source = (name: string) => readFileSync(join(REPO_ROOT, 'sources', name), 'utf8');
+const people: Record<string, string[]> = parse(source('us-2027-people.yaml'));
+const dates = source('us-2027.tsv').trim().split(/\r?\n/).slice(1).map(line => {
+  const [date, number, gospel, page, selection, altNumber, altGospel] = line.split('\t');
+  const entry = byDate.get(date);
+  const day = entry?.observance;
+  const roles: Record<string, string[]> = {};
+  function assign(id: string | undefined, role: string) {
+    if (id) (roles[id] ??= []).push(role);
+  }
+  assign(entry?.id, 'Calendar entry');
+  assign(day?.reflection_id, 'Reflection');
+  for (const id of people[date] ?? []) assign(id, 'Celebration');
+  for (const id of day?.gospel_person_ids ?? []) assign(id, 'In the Gospel');
+  return { date, number, gospel, page, selection, altNumber, altGospel, roles, hasEntry: !!entry };
+});
+const first = dates[0].date;
+const last = dates[dates.length - 1].date;
+const items = entries.map(({object: o, slug}) => {
+  const flags: Record<string, string> = {};
+  const missing = o.sources.filter(s => !s.url).length;
+  if (missing) flags.links = `Check access for ${missing} of ${o.sources.length} sources`;
+  if (!o.source_fidelity) flags.fidelity = 'Assess source fidelity';
+  if (!o.classification?.claim_type && !(o.classification === null && o.notes)) {
+    flags.claim = 'Check classification';
+  }
+  if (Object.values(o.relationships ?? {}).flat().some(id => !ids.has(id))) {
+    flags.related = 'Resolve related IDs';
+  }
+  if (o.review.status !== 'draft' && (!o.review.reviewed_by?.length || !o.review.reviewed_at ||
+      !/^[a-f0-9]{40}$/.test(o.review.review_commit ?? '') ||
+      o.source_fidelity?.needs_theological_review !== (o.review.status === 'community-reviewed'))) {
+    flags.evidence = 'Check review evidence';
+  }
+  const proposal = '/propose?' + new URLSearchParams({slug, id: o.id, title: o.title}).toString();
+  return { o, slug, proposal, flags };
+});
+---
+
+<BaseLayout title="Knowledge review" description="Check sources and prepare entries for human review." robots="noindex, nofollow">
+  <article class="section-tight shell fade-in">
+    <p class="eyebrow"><a href="/review">Review queue</a> / Knowledge</p>
+    <h1 class="h1">Knowledge review</h1>
+    <p class="lede reading">Check an entry against its sources. Each reflection, calendar entry and biography has its own review history.</p>
+    <details class="instructions">
+      <summary>How to review an entry</summary>
+      <ol class="reading">
+        <li>Open the cited passages. Check the wording, source rights, classification and related records. Record how closely the entry follows its sources.</li>
+        <li>Use the proposal form for corrections. An appointed community reviewer checks the evidence and keeps theological review pending.</li>
+        <li>An appointed theological reviewer checks the teaching and pastoral boundaries. Record the reviewer’s public username, time and review commit in Git. Material edits return the entry to draft.</li>
+      </ol>
+      <p>This page only displays public records. It cannot grant approval. <a href={githubFileUrl('docs/REVIEW_CHECKLIST.md')} target="_blank" rel="noopener noreferrer">Read the checklist ↗</a></p>
+    </details>
+    <section class="lookup" aria-labelledby="lookup-title" data-dates={JSON.stringify(dates)}>
+      <div>
+        <h2 class="h3" id="lookup-title">U.S. calendar</h2>
+        <p>{dates.length} dates · {dates.filter(d => d.hasEntry).length} entries · {dates.filter(d => byDate.get(d.date)?.observance?.reflection_id).length} reflections</p>
+      </div>
+      <label>Review a date
+        <input id="day" type="date" min={first} max={last} />
+      </label>
+      <div id="assignment" hidden aria-live="polite">
+        <strong id="passage"></strong>
+        <span id="selection"></span>
+        <a id="calendar-source" target="_blank" rel="noopener noreferrer">U.S. calendar ↗</a>
+        <p id="alternate"></p>
+        <p id="prepare"></p>
+      </div>
+    </section>
+    <form id="filters" role="search">
+      <label>Find an entry<input type="search" id="search-text" placeholder="Name, passage or topic" /></label>
+      <label>Type<select id="kind"><option value="">All types</option>{types.map(t => <option>{t}</option>)}</select></label>
+      <label>Review stage<select id="stage">
+        <option value="">All stages</option><option value="draft">Draft</option>
+        <option value="community-reviewed">Community reviewed</option>
+        <option value="theologically-reviewed">Theologically reviewed</option>
+      </select></label>
+      <label>Follow-up<select id="gap">
+        <option value="">All entries</option><option value="links">Source links</option>
+        <option value="fidelity">Source fidelity</option><option value="claim">Classification</option>
+        <option value="related">Related entries</option><option value="evidence">Review evidence</option>
+      </select></label>
+      <button type="button" class="btn btn-secondary" id="clear-filters">Clear all</button>
+    </form>
+    <p id="found" class="meta" role="status">{items.length} entries</p>
+    {items.map(({o, slug, flags, proposal}) => (
+      <details class="entry" data-id={o.id} data-kind={o.entity_type} data-stage={o.review.status} data-gaps={Object.keys(flags).join(' ')}>
+        <summary>
+          <span class="name">{o.title}</span>
+          <span class="role"></span>
+          <ReviewBadge status={o.review.status} />
+        </summary>
+        <div class="reading">
+          <p>{o.summary}</p>
+          {o.reflection_question && <p><em>{o.reflection_question}</em></p>}
+          <ul>{o.sources.map(s => <li>{s.url?.startsWith('https://') ?
+            <a href={s.url} target="_blank" rel="noopener noreferrer">{s.reference} ↗</a> : s.reference}</li>)}</ul>
+          {Object.keys(flags).length > 0 && <p class="follow">{Object.values(flags).join(' · ')}</p>}
+          <p class="actions"><a href={'/knowledge/' + slug}>Full entry and history</a>
+            <a href={proposal}>Propose a correction</a></p>
+        </div>
+      </details>
+    ))}
+  </article>
+</BaseLayout>
+
+<script>
+  type Day = {
+    date: string; number: string; gospel: string; page: string; selection?: string;
+    altNumber?: string; altGospel?: string; hasEntry: boolean; roles: Record<string, string[]>;
+  };
+  const days: Day[] = JSON.parse(document.querySelector<HTMLElement>('[data-dates]')!.dataset.dates!);
+  const day = document.querySelector<HTMLInputElement>('#day')!;
+  const filters = document.querySelector<HTMLFormElement>('#filters')!;
+  const input = (id: string) => document.querySelector<HTMLInputElement | HTMLSelectElement>('#' + id)!;
+  const normalize = (str: string) => str.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[–—]/g,'-');
+  const items = Array.from(document.querySelectorAll<HTMLDetailsElement>('.entry'), el => ({
+    el, text: normalize(el.dataset.id + ' ' + el.textContent),
+  }));
+  const dayParam = new URL(location.href).searchParams.get('date');
+  if (days.some(d => d.date === dayParam)) day.value = dayParam!;
+  function update() {
+    const chosen = days.find(d => d.date === day.value);
+    document.getElementById('assignment')!.hidden = !chosen;
+    if (chosen) {
+      document.getElementById('passage')!.textContent = chosen.gospel + ' · Lectionary ' + chosen.number;
+      document.getElementById('selection')!.textContent = chosen.selection || '';
+      const source = document.querySelector<HTMLAnchorElement>('#calendar-source')!;
+      source.href = 'https://www.usccb.org/resources/2027cal.pdf#page=' + chosen.page;
+      document.getElementById('alternate')!.textContent = chosen.altGospel ?
+        'Where Ascension falls on Thursday, use ' + chosen.altGospel + ' · ' + chosen.altNumber + '.' : '';
+      document.getElementById('prepare')!.textContent = chosen.hasEntry ? '' :
+        'No calendar entry yet. Preview a draft with python3 scripts/prepare_day.py ' + chosen.date;
+    }
+    const needle = normalize(input('search-text').value.trim());
+    const kind = input('kind').value, stage = input('stage').value, gap = input('gap').value;
+    let count = 0;
+    for (const { el, text } of items) {
+      const data = el.dataset;
+      const role = chosen?.roles[data.id!];
+      el.hidden = (!!day.value && !role) || (!!kind && kind !== data.kind) || (!!stage && stage !== data.stage) ||
+        (!!gap && !data.gaps!.split(' ').includes(gap)) || !text.includes(needle);
+      el.querySelector('.role')!.textContent = role?.join(' · ') ?? '';
+      if (!el.hidden) count++;
+    }
+    document.getElementById('found')!.textContent = day.value && !chosen ? 'Choose a date from ' + day.min + ' through ' + day.max :
+      count ? count + (count === 1 ? ' entry' : ' entries') : 'No entries match these filters.';
+  }
+  function changeDay() {
+    const url = new URL(location.href);
+    if (day.value && day.validity.valid) url.searchParams.set('date', day.value);
+    else url.searchParams.delete('date');
+    history.replaceState(null, '', url);
+    update();
+  }
+  filters.addEventListener('submit', e => e.preventDefault());
+  filters.addEventListener('input', update);
+  day.addEventListener('input', changeDay);
+  document.getElementById('clear-filters')!.addEventListener('click', () => {
+    filters.reset();
+    day.value = '';
+    changeDay();
+  });
+  update();
+</script>
+
+<style>
+  [hidden] { display:none !important; }
+  .instructions { margin:var(--space-5) 0; }
+  summary { cursor:pointer; padding:var(--space-3) 0; }
+  summary::marker, .follow { color:var(--missal); }
+  .lookup, form, .actions { display:flex; flex-wrap:wrap; gap:var(--space-4); align-items:end; }
+  .lookup { justify-content:space-between; padding:var(--space-5); background:var(--surface); border-block:1px solid var(--rule); }
+  .lookup p, .lookup h2 { margin:0; }
+  #assignment { width:100%; border-top:1px solid var(--rule-soft); padding-top:var(--space-3); }
+  #assignment strong, #assignment span, .name, .role { margin-right:var(--space-3); }
+  #assignment a { display:inline-block; }
+  #assignment span:empty { display:none; }
+  form { margin:var(--space-5) 0; }
+  label { display:grid; gap:var(--space-1); font-size:1rem; min-width:0; }
+  form label { flex:1 1 170px; }
+  form label:first-child { flex-grow:2; }
+  select, input { border:1px solid var(--rule); background:var(--near-paper); border-radius:0; padding:var(--space-2); color:var(--ink); font:inherit; min-width:0; min-height:46px; }
+  .entry { border-top:1px solid var(--rule-soft); overflow-wrap:anywhere; }
+  .name { font:600 1.5rem/1.3 var(--font-display); }
+  .role { color:var(--muted); font-style:italic; }
+  .role:empty { display:none; }
+  .entry[open] { padding-bottom:var(--space-4); }
+  @media (max-width:600px) { form label, .lookup label { flex-basis:100%; } }
+</style>

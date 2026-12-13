@@ -1,0 +1,25 @@
+# DRAFT — theological review pending
+id: event.vatican-i
+entity_type: event
+title: First Vatican Council
+summary: In 1870 the First Vatican Council issued Pastor aeternus. Its fourth chapter sets
+  out the conditions for an infallible papal definition concerning faith or morals.
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: ecumenical-council
+  reference: First Vatican Council, Pastor aeternus, chapter 4, July 18, 1870
+  url: https://www.vatican.va/content/pius-ix/en/documents/constitutio-dogmatica-pastor-aeternus-18-iulii-1870.html
+  note: External reference only.
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 891
+  url: https://www.vatican.va/archive/ENG0015/__P2A.HTM
+  note: External reference only.
+relationships:
+  related:
+  - doctrine.papacy.infallibility
+  - doctrine.magisterium
+notes: Original AI-assisted draft. Classification and source fit await human review.

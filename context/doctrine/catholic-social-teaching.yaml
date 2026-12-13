@@ -1,0 +1,22 @@
+# DRAFT — theological review pending
+id: doctrine.catholic-social-teaching
+entity_type: teaching
+title: Catholic social teaching
+summary: The Church draws on the Gospel to examine how people live and work together. Her
+  social teaching offers principles for judging economic arrangements and acting for human
+  dignity.
+classification:
+  claim_type: moral-teaching
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 2419–2423
+  url: https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/iii_the_social_doctrine_of_the_church.html
+  note: External reference only.
+relationships:
+  related:
+  - doctrine.conscience
+  - moral.prudence.business-layoffs
+notes: Original AI-assisted draft. Classification and source fit await human review.

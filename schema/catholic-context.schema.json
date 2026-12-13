@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://catholiccontext.org/schema/catholic-context.schema.json",
   "title": "Catholic Context Knowledge Object",
-  "description": "Schema v0.5 for a source-grounded Catholic Context knowledge object. Entity identity is modeled separately from theological claim classification. Source-fidelity assessment is separate from theological review. External IDs are optional aliases, not teaching sources.",
+  "description": "Schema v0.6 for a source-grounded Catholic Context knowledge object. Entity identity is modeled separately from theological claim classification. Source-fidelity assessment is separate from theological review. External IDs are optional aliases, not teaching sources.",
   "type": "object",
   "additionalProperties": false,
   "required": ["id", "title", "entity_type", "summary", "review", "sources"],
@@ -168,7 +168,12 @@
       "properties": {
         "calendar": { "const": "US-Roman" },
         "date": { "type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
-        "lectionary": { "type": "integer", "minimum": 1 },
+        "lectionary": {
+          "oneOf": [
+            { "type": "integer", "minimum": 1 },
+            { "type": "string", "pattern": "^[1-9][0-9]*[A-Z]$" }
+          ]
+        },
         "gospel": { "type": "string", "minLength": 1 },
         "memorial_id": { "type": "string", "minLength": 1 },
         "reflection_id": { "type": "string", "minLength": 1 },

@@ -1,0 +1,22 @@
+# DRAFT — theological review pending
+id: doctrine.marriage
+entity_type: teaching
+title: Marriage
+summary: In marriage a man and a woman enter a covenant for their whole lives, ordered to
+  their good as spouses and to welcoming and raising children. Between baptized persons
+  this covenant is a sacrament.
+classification:
+  claim_type: doctrine
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 1601
+  url: https://www.vatican.va/archive/ENG0015/__P50.HTM
+  note: External reference only.
+relationships:
+  related:
+  - concept.sacrament
+  - boundary.canonical-status
+notes: Original AI-assisted draft. Classification and source fit await human review.

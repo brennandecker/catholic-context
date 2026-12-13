@@ -1,0 +1,22 @@
+# DRAFT — theological review pending
+id: doctrine.conscience
+entity_type: teaching
+title: Conscience
+summary: Conscience is the judgment of reason by which a person recognizes the moral character
+  of a particular choice. It concerns actions we are considering as well as those we have
+  already taken.
+classification:
+  claim_type: moral-teaching
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 1777–1782
+  url: https://www.vatican.va/archive/ENG0015/__P5Z.HTM
+  note: External reference only.
+relationships:
+  related:
+  - doctrine.moral-law
+  - boundary.gods-will
+notes: Original AI-assisted draft. Classification and source fit await human review.

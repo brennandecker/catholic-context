@@ -1,0 +1,26 @@
+# DRAFT — theological review pending
+id: doctrine.holy-spirit
+entity_type: teaching
+title: The Holy Spirit
+summary: The Holy Spirit is a divine Person of the Trinity. The Spirit makes it possible
+  for us to recognize Jesus as Lord and to address God as our Father.
+classification:
+  claim_type: doctrine
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 683–685
+  url: https://www.vatican.va/archive/ENG0015/__P1Y.HTM
+  note: External reference only.
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 245
+  url: https://www.vatican.va/archive/ENG0015/__P17.HTM
+  note: External reference only.
+relationships:
+  related:
+  - doctrine.trinity
+  - sacrament.confirmation
+  - event.first-council-of-constantinople
+notes: Original AI-assisted draft. Classification and source fit await human review.

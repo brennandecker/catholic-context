@@ -1,0 +1,32 @@
+# DRAFT — theological review pending
+id: liturgy.us.2026-12-25
+entity_type: liturgy
+title: Christmas Mass during the Day
+summary: The U.S. calendar assigns John 1:1–18 to the Christmas Mass during the Day on December
+  25, 2026 (Lectionary 16).
+classification: null
+review:
+  status: draft
+sources:
+- source_type: liturgy
+  reference: U.S. liturgical calendar for 2027, 2026-12-25
+  url: https://www.usccb.org/resources/2027cal.pdf#page=15
+  note: External reference only.
+- source_type: scripture
+  reference: 2026-12-25 — John 1:1–18
+  url: https://bible.usccb.org/bible/readings/122526-Day.cfm
+  note: External reference only.
+relationships:
+  related:
+  - person.st-john-the-baptist
+  - devotion.us.2026-12-25
+notes: Calendar metadata for the U.S. Roman Rite. Local assignments and other Masses may
+  differ.
+observance:
+  calendar: US-Roman
+  date: '2026-12-25'
+  lectionary: 16
+  gospel: John 1:1–18
+  gospel_person_ids:
+  - person.st-john-the-baptist
+  reflection_id: devotion.us.2026-12-25

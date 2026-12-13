@@ -1,0 +1,29 @@
+# DRAFT — theological review pending
+id: person.st-thomas-the-apostle
+entity_type: person
+title: St. Thomas the Apostle
+summary: When Jesus decided to return to Judea after the death of Lazarus, Thomas urged
+  his companions to go with him despite the danger. Later, on seeing the risen Jesus, Thomas
+  professed his faith in him.
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: scripture
+  reference: John 11:7–16
+  url: https://bible.usccb.org/bible/john/11
+  note: External reference only.
+- source_type: scripture
+  reference: John 20:24–29
+  url: https://bible.usccb.org/bible/john/20
+  note: External reference only.
+- source_type: liturgy
+  reference: U.S. liturgical calendar for 2027, 2027-07-03
+  url: https://www.usccb.org/resources/2027cal.pdf#page=34
+  note: External reference only.
+relationships:
+  related:
+  - person.st-mary-magdalene
+notes: Original AI-assisted draft. Classification and source fit await human review.

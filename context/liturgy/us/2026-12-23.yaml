@@ -1,0 +1,36 @@
+# DRAFT — theological review pending
+id: liturgy.us.2026-12-23
+entity_type: liturgy
+title: Wednesday of the Fourth Week of Advent
+summary: The U.S. calendar assigns Luke 1:57–66 to Wednesday of the Fourth Week of Advent
+  on December 23, 2026 (Lectionary 199).
+classification: null
+review:
+  status: draft
+sources:
+- source_type: liturgy
+  reference: U.S. liturgical calendar for 2027, 2026-12-23
+  url: https://www.usccb.org/resources/2027cal.pdf#page=15
+  note: External reference only.
+- source_type: scripture
+  reference: 2026-12-23 — Luke 1:57–66
+  url: https://bible.usccb.org/bible/readings/122326.cfm
+  note: External reference only.
+relationships:
+  related:
+  - person.elizabeth
+  - person.zechariah
+  - person.st-john-the-baptist
+  - devotion.us.2026-12-23
+notes: Calendar metadata for the U.S. Roman Rite. Local assignments and other Masses may
+  differ.
+observance:
+  calendar: US-Roman
+  date: '2026-12-23'
+  lectionary: 199
+  gospel: Luke 1:57–66
+  gospel_person_ids:
+  - person.elizabeth
+  - person.zechariah
+  - person.st-john-the-baptist
+  reflection_id: devotion.us.2026-12-23

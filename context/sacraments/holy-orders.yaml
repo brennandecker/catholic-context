@@ -1,0 +1,21 @@
+# DRAFT — theological review pending
+id: sacrament.holy-orders
+entity_type: sacrament
+title: Holy Orders
+summary: Through Holy Orders the ministry Christ entrusted to the apostles continues in
+  the Church. The three degrees of this sacrament are bishop, priest and deacon.
+classification:
+  claim_type: doctrine
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 1536
+  url: https://www.vatican.va/archive/ENG0015/__P4R.HTM
+  note: External reference only.
+relationships:
+  related:
+  - concept.sacrament
+  - doctrine.discipline.priestly-celibacy
+notes: Original AI-assisted draft. Classification and source fit await human review.

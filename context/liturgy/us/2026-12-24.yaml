@@ -1,0 +1,34 @@
+# DRAFT — theological review pending
+id: liturgy.us.2026-12-24
+entity_type: liturgy
+title: Christmas Eve morning Mass
+summary: The U.S. calendar assigns Luke 1:67–79 to the Christmas Eve morning Mass on December
+  24, 2026 (Lectionary 200).
+classification: null
+review:
+  status: draft
+sources:
+- source_type: liturgy
+  reference: U.S. liturgical calendar for 2027, 2026-12-24
+  url: https://www.usccb.org/resources/2027cal.pdf#page=15
+  note: External reference only.
+- source_type: scripture
+  reference: 2026-12-24 — Luke 1:67–79
+  url: https://bible.usccb.org/bible/readings/122426.cfm
+  note: External reference only.
+relationships:
+  related:
+  - person.zechariah
+  - person.st-john-the-baptist
+  - devotion.us.2026-12-24
+notes: Calendar metadata for the U.S. Roman Rite. Local assignments and other Masses may
+  differ.
+observance:
+  calendar: US-Roman
+  date: '2026-12-24'
+  lectionary: 200
+  gospel: Luke 1:67–79
+  gospel_person_ids:
+  - person.zechariah
+  - person.st-john-the-baptist
+  reflection_id: devotion.us.2026-12-24

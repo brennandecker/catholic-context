@@ -1,0 +1,22 @@
+# DRAFT — theological review pending
+id: doctrine.church
+entity_type: teaching
+title: The Church
+summary: The word Church can name a local assembly, a particular community or all believers
+  gathered by God throughout the world. These meanings belong together in the Body of Christ.
+classification:
+  claim_type: doctrine
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 751–752
+  url: https://www.vatican.va/archive/ENG0015/__P27.HTM
+  note: External reference only.
+relationships:
+  related:
+  - doctrine.communion-of-saints
+  - doctrine.holy-spirit
+  - sacrament.eucharist
+notes: Original AI-assisted draft. Classification and source fit await human review.

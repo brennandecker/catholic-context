@@ -1,0 +1,29 @@
+# DRAFT — theological review pending
+id: person.st-mary-magdalene
+entity_type: person
+title: St. Mary Magdalene
+summary: Mary Magdalene stood near the cross of Jesus. On Easter morning, she recognized
+  him when he spoke her name and went to tell the disciples that she had seen him.
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: scripture
+  reference: John 19:25
+  url: https://bible.usccb.org/bible/john/19
+  note: External reference only.
+- source_type: scripture
+  reference: John 20:1–2, 11–18
+  url: https://bible.usccb.org/bible/john/20
+  note: External reference only.
+- source_type: liturgy
+  reference: U.S. liturgical calendar for 2027, 2027-07-22
+  url: https://www.usccb.org/resources/2027cal.pdf#page=35
+  note: External reference only.
+relationships:
+  related:
+  - person.st-peter-the-apostle
+  - person.st-thomas-the-apostle
+notes: Original AI-assisted draft. Classification and source fit await human review.

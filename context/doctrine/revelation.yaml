@@ -1,0 +1,21 @@
+# DRAFT — theological review pending
+id: doctrine.revelation
+entity_type: teaching
+title: Divine Revelation
+summary: God makes himself known through deeds and words that illuminate one another. In
+  Christ he invites us into communion with himself.
+classification:
+  claim_type: doctrine
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 51–53
+  url: https://www.vatican.va/archive/ENG0015/__PF.HTM
+  note: External reference only.
+relationships:
+  related:
+  - doctrine.scripture-and-tradition
+  - doctrine.god
+notes: Original AI-assisted draft. Classification and source fit await human review.

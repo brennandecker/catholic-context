@@ -1,0 +1,25 @@
+# DRAFT — theological review pending
+id: person.st-francis-xavier
+entity_type: person
+title: St. Francis Xavier
+summary: Francis Xavier was a Jesuit missionary. A conversation in India with a man from
+  Japan led him to learn about that country and eventually to travel there to preach the
+  Gospel.
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: other
+  reference: Francis, General Audience on Francis Xavier, May 17, 2023
+  url: https://www.vatican.va/content/francesco/en/audiences/2023/documents/20230517-udienza-generale.html
+  note: External reference only.
+- source_type: liturgy
+  reference: U.S. liturgical calendar for 2027, 2026-12-03
+  url: https://www.usccb.org/resources/2027cal.pdf#page=13
+  note: External reference only.
+relationships:
+  related:
+  - doctrine.church
+notes: Original AI-assisted draft. Classification and source fit await human review.

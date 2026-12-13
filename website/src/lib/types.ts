@@ -79,7 +79,7 @@ export interface KnowledgeObject {
   observance?: {
     calendar: 'US-Roman';
     date: string;
-    lectionary: number;
+    lectionary: number | string;
     gospel: string;
     memorial_id?: string;
     gospel_person_ids: string[];

@@ -1,0 +1,32 @@
+# DRAFT — theological review pending
+id: liturgy.us.2026-12-26
+entity_type: liturgy
+title: Feast of St. Stephen
+summary: The U.S. calendar assigns Matthew 10:17–22 to the Feast of St. Stephen on December
+  26, 2026 (Lectionary 696).
+classification: null
+review:
+  status: draft
+sources:
+- source_type: liturgy
+  reference: U.S. liturgical calendar for 2027, 2026-12-26
+  url: https://www.usccb.org/resources/2027cal.pdf#page=15
+  note: External reference only.
+- source_type: scripture
+  reference: 2026-12-26 — Matthew 10:17–22
+  url: https://bible.usccb.org/bible/readings/122626.cfm
+  note: External reference only.
+relationships:
+  related:
+  - person.st-stephen-the-protomartyr
+  - devotion.us.2026-12-26
+notes: Calendar metadata for the U.S. Roman Rite. Local assignments and other Masses may
+  differ.
+observance:
+  calendar: US-Roman
+  date: '2026-12-26'
+  lectionary: 696
+  gospel: Matthew 10:17–22
+  gospel_person_ids: []
+  reflection_id: devotion.us.2026-12-26
+  memorial_id: person.st-stephen-the-protomartyr

@@ -1,0 +1,22 @@
+# DRAFT — theological review pending
+id: devotion.us.2026-12-21
+entity_type: devotion
+title: At the door · 2026-12-21
+summary: Mary makes the journey to Elizabeth. Elizabeth hears her greeting and speaks a
+  blessing. Think of the last time someone was plainly glad you had come.
+classification:
+  claim_type: devotional-practice
+  certainty: not-applicable
+review:
+  status: draft
+sources:
+- source_type: scripture
+  reference: 2026-12-21 — Luke 1:39–45
+  url: https://bible.usccb.org/bible/readings/122126.cfm
+  note: External reference only.
+relationships:
+  related:
+  - liturgy.us.2026-12-21
+notes: Original AI-assisted meditation for private prayer. Read the Gospel alongside this
+  draft.
+reflection_question: Whose welcome do you still remember, and what made it feel like home?

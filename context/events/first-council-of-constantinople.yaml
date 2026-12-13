@@ -1,0 +1,23 @@
+# DRAFT — theological review pending
+id: event.first-council-of-constantinople
+entity_type: event
+title: First Council of Constantinople (381)
+summary: In 381 the second ecumenical council at Constantinople professed the divinity of
+  the Holy Spirit. Its confession places the Spirit alongside the Father and the Son in
+  Christian worship.
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 245
+  url: https://www.vatican.va/archive/ENG0015/__P17.HTM
+  note: External reference only.
+relationships:
+  related:
+  - event.first-council-of-nicaea
+  - doctrine.holy-spirit
+  - doctrine.trinity
+notes: Original AI-assisted draft. Classification and source fit await human review.

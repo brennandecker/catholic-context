@@ -1,0 +1,24 @@
+# DRAFT — theological review pending
+id: devotion.us.2026-12-25
+entity_type: devotion
+title: Here among us · 2026-12-25
+summary: John begins with the Word who was there before creation. Then he brings us close
+  enough to imagine God sharing an ordinary human day. Take a moment to notice the faces
+  around you or a familiar voice on the phone.
+classification:
+  claim_type: devotional-practice
+  certainty: not-applicable
+review:
+  status: draft
+sources:
+- source_type: scripture
+  reference: 2026-12-25 — John 1:1–18
+  url: https://bible.usccb.org/bible/readings/122526-Day.cfm
+  note: External reference only.
+relationships:
+  related:
+  - liturgy.us.2026-12-25
+notes: Original AI-assisted meditation for private prayer. Read the Gospel alongside this
+  draft.
+reflection_question: Where in the ordinary details of this Christmas would you like to welcome
+  Jesus?

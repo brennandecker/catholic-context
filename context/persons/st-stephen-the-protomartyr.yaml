@@ -1,0 +1,34 @@
+# DRAFT — theological review pending
+id: person.st-stephen-the-protomartyr
+entity_type: person
+title: St. Stephen the Protomartyr
+summary: Stephen was one of seven chosen after widows in the Greek-speaking community were
+  overlooked in the daily distribution. As he was being stoned, he prayed for the people
+  killing him.
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: scripture
+  reference: Acts 6:1–6
+  url: https://bible.usccb.org/bible/acts/6
+  note: External reference only.
+- source_type: scripture
+  reference: Acts 7:54–60
+  url: https://bible.usccb.org/bible/acts/7
+  note: External reference only.
+- source_type: other
+  reference: Benedict XVI, General Audience on Stephen, January 10, 2007
+  url: https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070110.html
+  note: External reference only.
+- source_type: liturgy
+  reference: U.S. liturgical calendar for 2027, 2026-12-26
+  url: https://www.usccb.org/resources/2027cal.pdf#page=15
+  note: External reference only.
+relationships:
+  related:
+  - person.st-paul-the-apostle
+  - liturgy.us.2026-12-26
+notes: Original AI-assisted draft. Classification and source fit await human review.

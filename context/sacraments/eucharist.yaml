@@ -1,0 +1,26 @@
+# DRAFT — theological review pending
+id: sacrament.eucharist
+entity_type: sacrament
+title: The Eucharist
+summary: In the Eucharist the Church celebrates the memorial of Christ’s sacrifice. In Holy
+  Communion the faithful receive Christ himself, who unites them more closely to one another.
+classification:
+  claim_type: doctrine
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 1324–1327
+  url: https://www.vatican.va/archive/ENG0015/__P3X.HTM
+  note: External reference only.
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 1362–1367, 1374
+  url: https://www.vatican.va/archive/ENG0015/__P41.HTM
+  note: External reference only.
+relationships:
+  related:
+  - liturgy.mass
+  - eucharist.real-presence
+  - concept.sacrament
+notes: Original AI-assisted draft. Classification and source fit await human review.
