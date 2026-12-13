@@ -1,0 +1,29 @@
+# DRAFT — theological review pending
+id: person.st-matthew-the-evangelist
+entity_type: person
+title: St. Matthew the Evangelist
+summary: The Gospel of Matthew describes Jesus calling Matthew as he sat at his customs
+  post. In the list of the Twelve in the next chapter, Matthew is identified by his work
+  as a tax collector.
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: scripture
+  reference: Matthew 9:9–13
+  url: https://bible.usccb.org/bible/matthew/9
+  note: External reference only.
+- source_type: scripture
+  reference: Matthew 10:2–4
+  url: https://bible.usccb.org/bible/matthew/10
+  note: External reference only.
+- source_type: liturgy
+  reference: U.S. liturgical calendar for 2027, 2027-09-21
+  url: https://www.usccb.org/resources/2027cal.pdf#page=41
+  note: External reference only.
+relationships:
+  related:
+  - person.st-james-the-less
+notes: Original AI-assisted draft. Classification and source fit await human review.

@@ -1,0 +1,26 @@
+# DRAFT — theological review pending
+id: person.st-joseph
+entity_type: person
+title: St. Joseph
+summary: In Matthew’s account, Joseph learns in a dream that he should welcome Mary into
+  his home and give her son the name Jesus.
+review:
+  status: draft
+sources:
+- source_type: scripture
+  reference: Daily readings, December 18, 2026 — Matthew 1:18–25
+  url: https://bible.usccb.org/bible/readings/121826.cfm
+  note: External reference only.
+- source_type: scripture
+  reference: Matthew 1:16
+  url: https://bible.usccb.org/bible/readings/121726.cfm
+relationships:
+  related:
+  - liturgy.us.2026-12-17
+  - liturgy.us.2026-12-18
+  - person.blessed-virgin-mary
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+notes: AI-assisted biographical or historical draft. Citations identify the sources for
+  review.

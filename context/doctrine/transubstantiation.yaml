@@ -1,0 +1,22 @@
+# DRAFT — theological review pending
+id: doctrine.transubstantiation
+entity_type: teaching
+title: Transubstantiation
+summary: At the consecration, the whole substance of the bread becomes Christ’s Body and
+  the whole substance of the wine becomes his Blood. The appearances of bread and wine remain.
+classification:
+  claim_type: doctrine
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 1375–1377
+  url: https://www.vatican.va/archive/ENG0015/__P41.HTM
+  note: External reference only.
+relationships:
+  related:
+  - eucharist.real-presence
+  - sacrament.eucharist
+  - event.council-of-trent
+notes: Original AI-assisted draft. Classification and source fit await human review.

@@ -1,0 +1,35 @@
+# DRAFT — theological review pending
+id: person.st-paul-the-apostle
+entity_type: person
+title: St. Paul the Apostle
+summary: Saul set out for Damascus to arrest followers of Jesus. After encountering Christ
+  on the road, he entered the city blind. Ananias came to him, and Saul regained his sight
+  and received Baptism.
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: scripture
+  reference: Acts 9:1–22
+  url: https://bible.usccb.org/bible/acts/9
+  note: External reference only.
+- source_type: scripture
+  reference: Acts 13:9
+  url: https://bible.usccb.org/bible/acts/13
+  note: External reference only.
+- source_type: liturgy
+  reference: U.S. liturgical calendar for 2027, 2027-01-25
+  url: https://www.usccb.org/resources/2027cal.pdf#page=18
+  note: External reference only.
+- source_type: liturgy
+  reference: U.S. liturgical calendar for 2027, 2027-06-29
+  url: https://www.usccb.org/resources/2027cal.pdf#page=33
+  note: External reference only.
+relationships:
+  related:
+  - sacrament.baptism
+  - person.st-stephen-the-protomartyr
+  - person.st-luke-the-evangelist
+notes: Original AI-assisted draft. Classification and source fit await human review.

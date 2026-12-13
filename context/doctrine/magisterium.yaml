@@ -1,0 +1,22 @@
+# DRAFT — theological review pending
+id: doctrine.magisterium
+entity_type: teaching
+title: The Magisterium
+summary: The Pope and the bishops in communion with him have the task of interpreting the
+  word of God authoritatively. In carrying out this service, they must first listen to what
+  has been handed on.
+classification:
+  claim_type: doctrine
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 85–87
+  url: https://www.vatican.va/archive/ENG0015/__PM.HTM
+  note: External reference only.
+relationships:
+  related:
+  - doctrine.scripture-and-tradition
+  - doctrine.papacy.infallibility
+notes: Original AI-assisted draft. Classification and source fit await human review.

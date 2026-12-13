@@ -1,0 +1,22 @@
+# DRAFT — theological review pending
+id: document.spiritual-canticle
+entity_type: document
+title: Spiritual Canticle
+summary: John of the Cross worked on this poem while imprisoned in Toledo. Its language
+  of love gives voice to the search for God.
+review:
+  status: draft
+sources:
+- source_type: other
+  reference: Benedict XVI, General Audience on St. John of the Cross, February 16, 2011
+    — Imprisonment and major works
+  url: https://www.vatican.va/content/benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20110216.html
+  note: External reference only.
+relationships:
+  related:
+  - person.st-john-of-the-cross
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+notes: AI-assisted biographical or historical draft. Citations identify the sources for
+  review.

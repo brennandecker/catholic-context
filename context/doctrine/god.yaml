@@ -1,0 +1,25 @@
+# DRAFT — theological review pending
+id: doctrine.god
+entity_type: teaching
+title: Faith in one God
+summary: Christians confess one God. Their profession of faith in the Father, the Son and
+  the Holy Spirit expresses that same faith in the one God.
+classification:
+  claim_type: doctrine
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 199–202
+  url: https://www.vatican.va/archive/ENG0015/__P16.HTM
+  note: External reference only.
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 253
+  url: https://www.vatican.va/archive/ENG0015/__P17.HTM
+  note: External reference only.
+relationships:
+  related:
+  - doctrine.trinity
+  - doctrine.revelation
+notes: Original AI-assisted draft. Classification and source fit await human review.

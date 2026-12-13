@@ -1,0 +1,32 @@
+# DRAFT — theological review pending
+id: liturgy.us.2026-12-22
+entity_type: liturgy
+title: Tuesday of the Fourth Week of Advent
+summary: The U.S. calendar assigns Luke 1:46–56 to Tuesday of the Fourth Week of Advent
+  on December 22, 2026 (Lectionary 198).
+classification: null
+review:
+  status: draft
+sources:
+- source_type: liturgy
+  reference: U.S. liturgical calendar for 2027, 2026-12-22
+  url: https://www.usccb.org/resources/2027cal.pdf#page=15
+  note: External reference only.
+- source_type: scripture
+  reference: 2026-12-22 — Luke 1:46–56
+  url: https://bible.usccb.org/bible/readings/122226.cfm
+  note: External reference only.
+relationships:
+  related:
+  - person.blessed-virgin-mary
+  - devotion.us.2026-12-22
+notes: Calendar metadata for the U.S. Roman Rite. Local assignments and other Masses may
+  differ.
+observance:
+  calendar: US-Roman
+  date: '2026-12-22'
+  lectionary: 198
+  gospel: Luke 1:46–56
+  gospel_person_ids:
+  - person.blessed-virgin-mary
+  reflection_id: devotion.us.2026-12-22

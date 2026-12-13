@@ -69,6 +69,7 @@ const related = relatedIds
     <section aria-labelledby="summary-heading" class="prose">
       <h2 class="h3" id="summary-heading">Summary</h2>
       <p>{object.summary}</p>
+      {object.reflection_question && <p class="marginalia">{object.reflection_question}</p>}
       {object.classification?.note && (
         <p class="marginalia">{object.classification.note}</p>
       )}

@@ -1,0 +1,25 @@
+# DRAFT — theological review pending
+id: doctrine.last-things
+entity_type: teaching
+title: Death, judgment and Christian hope
+summary: At death each person comes before Christ in a particular judgment. Christian hope
+  also looks ahead to the resurrection of the dead and the renewal of creation.
+classification:
+  claim_type: doctrine
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 1021–1022
+  url: https://www.vatican.va/archive/ENG0015/__P2L.HTM
+  note: External reference only.
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 1042–1045
+  url: https://www.vatican.va/archive/ENG0015/__P2Q.HTM
+  note: External reference only.
+relationships:
+  related:
+  - doctrine.purgatory
+  - doctrine.salvation
+notes: Original AI-assisted draft. Classification and source fit await human review.

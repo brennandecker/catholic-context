@@ -1,9 +1,11 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-const slug = Astro.url.searchParams.get('slug') || '';
-const contextId = Astro.url.searchParams.get('id') || '';
-const title = Astro.url.searchParams.get('title') || '';
+import { loadKnowledgeEntries } from '../lib/content';
+
+const contexts = loadKnowledgeEntries().map(({ slug, object }) => ({
+  slug, id: object.id, title: object.title,
+}));
 ---
 
 <BaseLayout
@@ -16,16 +18,10 @@ const title = Astro.url.searchParams.get('title') || '';
     <h1 class="h1">Propose a correction</h1>
     <p class="lede">Submit a sourced correction for review.</p>
 
+    <p id="selected-context" data-entries={JSON.stringify(contexts)}></p>
     <div id="propose-gate" class="stack" style="margin-top: var(--space-5);"></div>
 
     <form id="propose-form" class="stack" style="margin-top: var(--space-5); display:none; max-width: 40rem;">
-      <input type="hidden" name="context_slug" value={slug} />
-      <input type="hidden" name="context_id" value={contextId} />
-      <input type="hidden" name="context_title" value={title} />
-
-      <p class="meta">Context</p>
-      <p><strong>{title || slug || 'Unknown'}</strong><br /><span class="marginalia">{contextId}</span></p>
-
       <label class="meta" for="category">Category</label>
       <select class="field" id="category" name="category" required>
         <option value="source">Source / citation</option>
@@ -73,6 +69,13 @@ const title = Astro.url.searchParams.get('title') || '';
 <script>
   import { apiFetch, getSupabaseBrowserClient, hasSupabaseConfig } from '../lib/supabaseBrowser';
 
+  // Static builds have no request query. Resolve the pair in the browser against
+  // the canonical list, never a title supplied by a link.
+  const selected = document.querySelector<HTMLElement>('#selected-context')!;
+  const entries: { id: string; slug: string; title: string }[] = JSON.parse(selected.dataset.entries!);
+  const params = new URLSearchParams(location.search);
+  const context = entries.find(e => e.slug === params.get('slug') && e.id === params.get('id'));
+  if (context) selected.textContent = context.title + ' · ' + context.id;
   const gate = document.getElementById('propose-gate');
   const form = document.getElementById('propose-form');
   const status = document.getElementById('propose-status');
@@ -83,6 +86,8 @@ const title = Astro.url.searchParams.get('title') || '';
     !(status instanceof HTMLElement)
   ) {
     // no-op
+  } else if (!context) {
+    gate.innerHTML = '<p>Choose a valid entry from the <a href="/review/knowledge">knowledge review</a>.</p>';
   } else if (!hasSupabaseConfig()) {
     gate.innerHTML = '<p>Auth is not configured.</p>';
   } else {
@@ -105,9 +110,9 @@ const title = Astro.url.searchParams.get('title') || '';
           status.textContent = 'Submitting…';
           const fd = new FormData(form);
           const body = {
-            context_id: String(fd.get('context_id') || ''),
-            context_slug: String(fd.get('context_slug') || ''),
-            context_title: String(fd.get('context_title') || ''),
+            context_id: context.id,
+            context_slug: context.slug,
+            context_title: context.title,
             category: String(fd.get('category') || ''),
             problem: String(fd.get('problem') || ''),
             proposed_change: String(fd.get('proposed_change') || ''),

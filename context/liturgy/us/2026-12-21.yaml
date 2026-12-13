@@ -1,0 +1,36 @@
+# DRAFT — theological review pending
+id: liturgy.us.2026-12-21
+entity_type: liturgy
+title: Monday of the Fourth Week of Advent
+summary: The U.S. calendar assigns Luke 1:39–45 to Monday of the Fourth Week of Advent on
+  December 21, 2026 (Lectionary 197).
+classification: null
+review:
+  status: draft
+sources:
+- source_type: liturgy
+  reference: U.S. liturgical calendar for 2027, 2026-12-21
+  url: https://www.usccb.org/resources/2027cal.pdf#page=15
+  note: External reference only.
+- source_type: scripture
+  reference: 2026-12-21 — Luke 1:39–45
+  url: https://bible.usccb.org/bible/readings/122126.cfm
+  note: External reference only.
+relationships:
+  related:
+  - person.blessed-virgin-mary
+  - person.elizabeth
+  - person.zechariah
+  - devotion.us.2026-12-21
+notes: Calendar metadata for the U.S. Roman Rite. Local assignments and other Masses may
+  differ.
+observance:
+  calendar: US-Roman
+  date: '2026-12-21'
+  lectionary: 197
+  gospel: Luke 1:39–45
+  gospel_person_ids:
+  - person.blessed-virgin-mary
+  - person.elizabeth
+  - person.zechariah
+  reflection_id: devotion.us.2026-12-21

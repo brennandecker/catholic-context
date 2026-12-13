@@ -1,0 +1,34 @@
+# DRAFT — theological review pending
+id: liturgy.us.2026-12-18
+entity_type: liturgy
+title: Friday of the third week of Advent
+summary: On December 18, 2026, the U.S. calendar lists Matthew 1:18–25 as the Gospel for
+  Lectionary 194.
+review:
+  status: draft
+sources:
+- source_type: liturgy
+  reference: 2026 U.S. liturgical calendar, December 13–19 — 2026-12-18
+  url: https://www.usccb.org/resources/2026cal.pdf#page=48
+  note: External reference only.
+- source_type: scripture
+  reference: Daily readings, December 18, 2026 — Matthew 1:18–25
+  url: https://bible.usccb.org/bible/readings/121826.cfm
+  note: External reference only.
+relationships:
+  related:
+  - person.blessed-virgin-mary
+  - person.st-joseph
+  - devotion.us.2026-12-18
+observance:
+  calendar: US-Roman
+  date: '2026-12-18'
+  lectionary: 194
+  gospel: Matthew 1:18–25
+  gospel_person_ids:
+  - person.st-joseph
+  - person.blessed-virgin-mary
+  reflection_id: devotion.us.2026-12-18
+notes: Calendar metadata for the U.S. Roman Rite. Local calendars and alternate readings
+  may differ.
+classification: null

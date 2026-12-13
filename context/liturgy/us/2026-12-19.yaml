@@ -1,0 +1,36 @@
+# DRAFT — theological review pending
+id: liturgy.us.2026-12-19
+entity_type: liturgy
+title: Saturday of the third week of Advent
+summary: On December 19, 2026, the U.S. calendar lists Luke 1:5–25 as the Gospel for Lectionary
+  195.
+review:
+  status: draft
+sources:
+- source_type: liturgy
+  reference: 2026 U.S. liturgical calendar, December 13–19 — 2026-12-19
+  url: https://www.usccb.org/resources/2026cal.pdf#page=48
+  note: External reference only.
+- source_type: scripture
+  reference: Daily readings, December 19, 2026 — Luke 1:5–25
+  url: https://bible.usccb.org/bible/readings/121926.cfm
+  note: External reference only.
+relationships:
+  related:
+  - person.elizabeth
+  - person.st-john-the-baptist
+  - person.zechariah
+  - devotion.us.2026-12-19
+observance:
+  calendar: US-Roman
+  date: '2026-12-19'
+  lectionary: 195
+  gospel: Luke 1:5–25
+  gospel_person_ids:
+  - person.elizabeth
+  - person.st-john-the-baptist
+  - person.zechariah
+  reflection_id: devotion.us.2026-12-19
+notes: Calendar metadata for the U.S. Roman Rite. Local calendars and alternate readings
+  may differ.
+classification: null

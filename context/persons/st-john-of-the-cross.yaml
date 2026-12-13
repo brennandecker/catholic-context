@@ -1,0 +1,29 @@
+# DRAFT — theological review pending
+id: person.st-john-of-the-cross
+entity_type: person
+title: St. John of the Cross
+summary: Before he entered Carmel, John cared for patients in a hospital in Medina del Campo.
+  He later helped Teresa of Ávila reform Carmelite life. Pius XI named him a Doctor of the
+  Church in 1926.
+review:
+  status: draft
+sources:
+- source_type: other
+  reference: Benedict XVI, General Audience on St. John of the Cross, February 16, 2011
+    — Early life, collaboration with Teresa and recognition as a Doctor of the Church
+  url: https://www.vatican.va/content/benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20110216.html
+  note: External reference only.
+- source_type: liturgy
+  reference: 2026 U.S. liturgical calendar, December 13–19 — December 14, 2026
+  url: https://www.usccb.org/resources/2026cal.pdf#page=48
+  note: External reference only.
+relationships:
+  related:
+  - document.spiritual-canticle
+  - liturgy.us.2026-12-14
+  - person.st-teresa-of-avila
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+notes: AI-assisted biographical or historical draft. Citations identify the sources for
+  review.

@@ -1,0 +1,22 @@
+# DRAFT — theological review pending
+id: doctrine.salvation
+entity_type: teaching
+title: Salvation in Christ
+summary: Through the death and resurrection of Jesus, God offers us forgiveness and a share
+  in his life. The Holy Spirit gives the grace that turns us toward God.
+classification:
+  claim_type: doctrine
+  certainty: provisional
+review:
+  status: draft
+sources:
+- source_type: catechism
+  reference: Catechism of the Catholic Church, 1987–1992
+  url: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_2.html
+  note: External reference only.
+relationships:
+  related:
+  - doctrine.grace
+  - doctrine.salvation.non-catholics
+  - doctrine.holy-spirit
+notes: Original AI-assisted draft. Classification and source fit await human review.

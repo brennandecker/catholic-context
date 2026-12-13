@@ -1,0 +1,23 @@
+# DRAFT — theological review pending
+id: devotion.us.2026-12-22
+entity_type: devotion
+title: A place at the table · 2026-12-22
+summary: In the middle of her song of praise, Mary remembers people who are hungry. As you
+  plan your next meal, pause over that detail.
+classification:
+  claim_type: devotional-practice
+  certainty: not-applicable
+review:
+  status: draft
+sources:
+- source_type: scripture
+  reference: 2026-12-22 — Luke 1:46–56
+  url: https://bible.usccb.org/bible/readings/122226.cfm
+  note: External reference only.
+relationships:
+  related:
+  - liturgy.us.2026-12-22
+notes: Original AI-assisted meditation for private prayer. Read the Gospel alongside this
+  draft.
+reflection_question: Is there someone you could quietly help put food on the table this
+  week?

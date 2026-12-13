@@ -47,7 +47,7 @@ relationships:
   narrower: []
   related:
   - doctrine.mary.theotokos
-  - doctrine.communion.of-saints
+  - doctrine.communion-of-saints
   - doctrine.relics
 notes: >-
   Founding spine object for the eval prompt 'Do Catholics worship Mary?' Draft; theological
