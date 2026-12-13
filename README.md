@@ -62,6 +62,8 @@ No entry or model output should be interpreted as officially approved by the Cat
 
 ## Knowledge
 
+[Build a SQLite database and JSON snapshot](docs/knowledge-export.md) from the canonical YAML, with citations, relationships and individual review states.
+
 The Knowledge layer is the epistemic foundation: structured concepts, teachings, people, practices, relationships, citations, and provenance.
 
 A key design rule is that **what an object is** is separate from **the theological classification of claims about it**. For example, the Eucharist may be modeled as a sacrament/concept while a particular proposition about the Eucharist may be classified as doctrine.

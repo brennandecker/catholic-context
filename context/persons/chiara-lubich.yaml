@@ -1,0 +1,21 @@
+# DRAFT — theological review pending
+id: person.chiara-lubich
+entity_type: person
+title: Chiara Lubich
+summary: Chiara Lubich founded the Focolare Movement in Trent, Italy, during World War II.
+  Its members pursue Christian unity through dialogue and everyday relationships.
+review:
+  status: draft
+sources:
+- source_type: other
+  reference: About Us — Origins and aims
+  url: https://www.focolare.org/en/about-us/
+  note: External reference only.
+relationships:
+  related:
+  - institution.focolare
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+notes: AI-assisted biographical or historical draft. Citations identify the sources for
+  review.

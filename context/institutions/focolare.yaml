@@ -1,0 +1,21 @@
+# DRAFT — theological review pending
+id: institution.focolare
+entity_type: institution
+title: Focolare Movement
+summary: This movement began in 1943 in Trent. Its members seek unity across cultural and
+  religious differences.
+review:
+  status: draft
+sources:
+- source_type: other
+  reference: About Us — Origins and aims
+  url: https://www.focolare.org/en/about-us/
+  note: External reference only.
+relationships:
+  related:
+  - person.chiara-lubich
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+notes: AI-assisted biographical or historical draft. Citations identify the sources for
+  review.

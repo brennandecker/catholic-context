@@ -1,0 +1,22 @@
+# DRAFT — theological review pending
+id: person.elizabeth
+entity_type: person
+title: Elizabeth
+summary: Luke introduces Elizabeth as a descendant of Aaron. She and her husband Zechariah
+  become the parents of John the Baptist.
+review:
+  status: draft
+sources:
+- source_type: scripture
+  reference: Daily readings, December 19, 2026 — Luke 1:5–25
+  url: https://bible.usccb.org/bible/readings/121926.cfm
+  note: External reference only.
+relationships:
+  related:
+  - liturgy.us.2026-12-19
+  - person.zechariah
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+notes: AI-assisted biographical or historical draft. Citations identify the sources for
+  review.

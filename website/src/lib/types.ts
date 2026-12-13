@@ -76,6 +76,16 @@ export interface KnowledgeObject {
   };
   source_fidelity?: SourceFidelity | null;
   sources: KnowledgeSource[];
+  observance?: {
+    calendar: 'US-Roman';
+    date: string;
+    lectionary: number;
+    gospel: string;
+    memorial_id?: string;
+    gospel_person_ids: string[];
+    reflection_id?: string;
+  };
+  reflection_question?: string;
   external_ids?: ExternalId[] | null;
   relationships?: {
     broader?: string[];

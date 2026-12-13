@@ -1,0 +1,32 @@
+# DRAFT — theological review pending
+id: liturgy.us.2026-12-13
+entity_type: liturgy
+title: Third Sunday of Advent
+summary: On December 13, 2026, the U.S. calendar lists John 1:6–8, 19–28 as the Gospel for
+  Lectionary 8.
+review:
+  status: draft
+sources:
+- source_type: liturgy
+  reference: 2026 U.S. liturgical calendar, December 13–19 — 2026-12-13
+  url: https://www.usccb.org/resources/2026cal.pdf#page=48
+  note: External reference only.
+- source_type: scripture
+  reference: Daily readings, December 13, 2026 — John 1:6–8, 19–28
+  url: https://bible.usccb.org/bible/readings/121326.cfm
+  note: External reference only.
+relationships:
+  related:
+  - person.st-john-the-baptist
+  - devotion.us.2026-12-13
+observance:
+  calendar: US-Roman
+  date: '2026-12-13'
+  lectionary: 8
+  gospel: John 1:6–8, 19–28
+  gospel_person_ids:
+  - person.st-john-the-baptist
+  reflection_id: devotion.us.2026-12-13
+notes: Calendar metadata for the U.S. Roman Rite. Local calendars and alternate readings
+  may differ.
+classification: null

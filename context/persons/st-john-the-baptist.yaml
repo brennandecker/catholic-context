@@ -1,0 +1,32 @@
+# DRAFT — theological review pending
+id: person.st-john-the-baptist
+entity_type: person
+title: St. John the Baptist
+summary: In the Gospel of John, the Baptist answers a delegation at the Jordan. Luke also
+  describes him sending two disciples to ask Jesus about his mission.
+review:
+  status: draft
+sources:
+- source_type: scripture
+  reference: Daily readings, December 13, 2026 — John 1:19–28
+  url: https://bible.usccb.org/bible/readings/121326.cfm
+  note: External reference only.
+- source_type: scripture
+  reference: Bible, Luke 7 — Luke 7:18b–23
+  url: https://bible.usccb.org/bible/luke/7
+  note: External reference only.
+- source_type: scripture
+  reference: Luke 1:5–25
+  url: https://bible.usccb.org/bible/readings/121926.cfm
+relationships:
+  related:
+  - liturgy.us.2026-12-13
+  - liturgy.us.2026-12-14
+  - liturgy.us.2026-12-15
+  - liturgy.us.2026-12-16
+  - liturgy.us.2026-12-19
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+notes: AI-assisted biographical or historical draft. Citations identify the sources for
+  review.

@@ -1,0 +1,22 @@
+# DRAFT — theological review pending
+id: document.interior-castle
+entity_type: document
+title: The Interior Castle
+summary: Teresa of Ávila wrote this work in 1577. She uses the rooms of a castle to explore
+  the inner life of prayer.
+review:
+  status: draft
+sources:
+- source_type: other
+  reference: Benedict XVI, General Audience on St. Teresa of Ávila, February 2, 2011 — Discussion
+    of El Castillo interior
+  url: https://www.vatican.va/content/benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20110202.html
+  note: External reference only.
+relationships:
+  related:
+  - person.st-teresa-of-avila
+classification:
+  claim_type: historical-claim
+  certainty: provisional
+notes: AI-assisted biographical or historical draft. Citations identify the sources for
+  review.
